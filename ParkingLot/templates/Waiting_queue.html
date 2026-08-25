@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waiting Queue</title>
+
+    <link rel="stylesheet" href="../static/Waiting_queue.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <div class="icon">⏳</div>
+
+        <h1>Waiting Queue Management</h1>
+
+        <p>Vehicles waiting for available parking slots</p>
+
+    </div>
+
+    <!-- Queue Statistics -->
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h3>Total In Queue</h3>
+            <p>4</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Next Vehicle</h3>
+            <p>MH01AB1234</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Available Slots</h3>
+            <p>0</p>
+        </div>
+
+    </div>
+
+    <!-- Search Vehicle -->
+
+    <div class="search-section">
+
+        <input type="text"
+               placeholder="Search Vehicle Number">
+
+        <button>
+            Search
+        </button>
+
+    </div>
+
+    <!-- Queue Table -->
+
+    <div class="table-card">
+
+        <h2>Current Waiting Queue</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Position</th>
+                    <th>Vehicle Number</th>
+                    <th>Owner Name</th>
+                    <th>Vehicle Type</th>
+                    <th>Waiting Time</th>
+                    <th>Status</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr class="next-vehicle">
+                    <td>1</td>
+                    <td>MH01AB1234</td>
+                    <td>Manish</td>
+                    <td>Car</td>
+                    <td>15 Min</td>
+                    <td>Next Slot Assignment</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>MH02CD5678</td>
+                    <td>Rahul</td>
+                    <td>Bike</td>
+                    <td>12 Min</td>
+                    <td>Waiting</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>MH03XY9999</td>
+                    <td>Amit</td>
+                    <td>SUV</td>
+                    <td>8 Min</td>
+                    <td>Waiting</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>MH04KL1111</td>
+                    <td>Rohit</td>
+                    <td>Car</td>
+                    <td>5 Min</td>
+                    <td>Waiting</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Information Card -->
+
+    <div class="info-card">
+
+        <h3>Queue Information</h3>
+
+        <p>
+            Vehicles are assigned parking slots automatically
+            based on queue position when a slot becomes available.
+        </p>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="button-group">
+
+        <button class="status-btn"
+            onclick="window.location.href='/Parking_status'">
+            Parking Status
+        </button>
+
+        <button class="dashboard-btn"
+            onclick="window.location.href='/Dashboard'">
+            Back To Dashboard
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>

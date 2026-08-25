@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Exit</title>
+
+    <link rel="stylesheet" href="../static/Vehicle_exit.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <div class="icon">🚪</div>
+
+        <h1>Vehicle Exit</h1>
+
+        <p>Search and exit parked vehicles</p>
+
+    </div>
+
+    <!-- Search Section -->
+
+    <div class="search-section">
+
+        <input type="text"
+               placeholder="Enter Vehicle Number">
+
+        <button class="search-btn">
+            Search
+        </button>
+
+    </div>
+
+    <!-- Parked Vehicles Table -->
+
+    <div class="table-container">
+
+        <h2>Currently Parked Vehicles</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Vehicle No</th>
+                    <th>Owner</th>
+                    <th>Slot</th>
+                    <th>Entry Time</th>
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>MH01AB1234</td>
+                    <td>Manish</td>
+                    <td>A3</td>
+                    <td>10:00 AM</td>
+                    <td>Parked</td>
+                </tr>
+
+                <tr class="highlight">
+                    <td>MH02CD5678</td>
+                    <td>Rahul</td>
+                    <td>B1</td>
+                    <td>11:00 AM</td>
+                    <td>Parked</td>
+                </tr>
+
+                <tr>
+                    <td>MH03XY9999</td>
+                    <td>Amit</td>
+                    <td>C2</td>
+                    <td>09:30 AM</td>
+                    <td>Parked</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Selected Vehicle Details -->
+
+    <div class="details-card">
+
+        <div class="details-header">
+
+            <h2>Selected Vehicle Details</h2>
+
+            <span class="status">
+                Currently Parked
+            </span>
+
+        </div>
+
+        <table>
+
+            <tr>
+                <td><strong>Owner Name</strong></td>
+                <td>:</td>
+                <td>Rahul</td>
+            </tr>
+
+            <tr>
+                <td><strong>Vehicle Number</strong></td>
+                <td>:</td>
+                <td>MH02CD5678</td>
+            </tr>
+
+            <tr>
+                <td><strong>Vehicle Type</strong></td>
+                <td>:</td>
+                <td>Car</td>
+            </tr>
+
+            <tr>
+                <td><strong>Slot Number</strong></td>
+                <td>:</td>
+                <td>B1</td>
+            </tr>
+
+            <tr>
+                <td><strong>Entry Time</strong></td>
+                <td>:</td>
+                <td>11:00 AM</td>
+            </tr>
+
+            <tr>
+                <td><strong>Current Time</strong></td>
+                <td>:</td>
+                <td>01:00 PM</td>
+            </tr>
+
+            <tr>
+                <td><strong>Duration</strong></td>
+                <td>:</td>
+                <td>2 Hours</td>
+            </tr>
+
+            <tr>
+                <td><strong>Parking Charge</strong></td>
+                <td>:</td>
+                <td>₹40</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="button-group">
+
+        <button class="exit-btn">
+            Exit Vehicle
+        </button>
+
+        <button class="dashboard-btn"
+                onclick="window.location.href='/Dashboard'">
+
+            Back To Dashboard
+
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f3f4f6;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.entry-container{
+    width:100%;
+    max-width:500px;
+    background:#ffffff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.entry-container h1{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    display:block;
+    font-weight:600;
+    color:#333;
+    margin-bottom:6px;
+}
+
+.input-group input,
+.input-group select{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+    transition:0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 5px rgba(37,99,235,0.2);
+}
+
+/* Parking Rates Box */
+
+.rate-box{
+    background:#eff6ff;
+    border-left:5px solid #2563eb;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:18px;
+}
+
+.rate-box h3{
+    color:#1e40af;
+    margin-bottom:10px;
+}
+
+.rate-box p{
+    margin-bottom:5px;
+    color:#374151;
+}
+
+/* Slot Info Box */
+
+.info-box{
+    background:#ecfdf5;
+    border-left:5px solid #22c55e;
+    padding:12px;
+    border-radius:8px;
+    color:#166534;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+/* Button */
+
+button{
+    width:100%;
+    padding:14px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+    .entry-container{
+        padding:20px;
+    }
+
+    .entry-container h1{
+        font-size:26px;
+    }
+
+}

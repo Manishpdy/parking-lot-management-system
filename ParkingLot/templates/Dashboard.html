@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parking Lot Dashboard</title>
+
+    <link rel="stylesheet" href="../static/dashboard.css">
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            🚗 Parking Lot Management System
+        </div>
+
+        <div class="user-section">
+            <span>Admin</span>
+
+            <button onclick="window.location.href='/'">
+                Logout
+            </button>
+        </div>
+
+    </header>
+
+    <!-- Dashboard Cards -->
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>Total Slots</h3>
+            <p>50</p>
+        </div>
+
+        <div class="card">
+            <h3>Occupied</h3>
+            <p>35</p>
+        </div>
+
+        <div class="card">
+            <h3>Available</h3>
+            <p>15</p>
+        </div>
+
+        <div class="card">
+            <h3>Waiting Queue</h3>
+            <p>4</p>
+        </div>
+
+        <div class="card">
+            <h3>Today's Revenue</h3>
+            <p>₹1200</p>
+        </div>
+
+    </section>
+
+    <!-- Quick Actions -->
+
+    <section class="actions">
+
+        <button onclick="window.location.href='/Vehicle_entry'">
+            🚗 Vehicle Entry
+        </button>
+
+        <button onclick="window.location.href='/Vehicle_exit'">
+            🚪 Vehicle Exit
+        </button>
+
+        <button onclick="window.location.href='/Parking_status'">
+            🅿 Parking Status
+        </button>
+
+        <button onclick="window.location.href='/Waiting_queue'">
+            ⏳ Waiting Queue
+        </button>
+
+        <button onclick="window.location.href='/Vehicle_history'">
+            📋 Vehicle History
+        </button>
+
+    </section>
+
+    <!-- Main Section -->
+
+    <section class="main-content">
+
+        <!-- Parking Layout -->
+
+        <div class="parking-layout">
+
+            <h2>🅿 Parking Layout</h2>
+
+            <div class="legend">
+
+                <span class="legend-item">
+                    🟩 Available
+                </span>
+
+                <span class="legend-item">
+                    🟥 Occupied
+                </span>
+
+            </div>
+
+            <div class="slots">
+
+                <div class="slot available">A1</div>
+                <div class="slot available">A2</div>
+                <div class="slot occupied">A3</div>
+                <div class="slot occupied">A4</div>
+                <div class="slot available">A5</div>
+
+                <div class="slot occupied">B1</div>
+                <div class="slot available">B2</div>
+                <div class="slot available">B3</div>
+                <div class="slot occupied">B4</div>
+                <div class="slot available">B5</div>
+
+                <div class="slot available">C1</div>
+                <div class="slot occupied">C2</div>
+                <div class="slot available">C3</div>
+                <div class="slot occupied">C4</div>
+                <div class="slot available">C5</div>
+
+            </div>
+
+        </div>
+
+        <!-- Recent Activity -->
+
+        <div class="activity">
+
+            <h2>📋 Recent Activities</h2>
+
+            <ul>
+
+                <li>🚗 MH01AB1234 Entered</li>
+
+                <li>🚪 MH02CD5678 Exited</li>
+
+                <li>⏳ MH03XY7890 Added To Queue</li>
+
+                <li>🅿 Slot A2 Assigned</li>
+
+                <li>🚗 MH04ZZ1111 Entered</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Today's Summary -->
+
+    <section class="summary">
+
+        <h2>📈 Today's Summary</h2>
+
+        <div class="summary-grid">
+
+            <div class="summary-box">
+                <h4>Total Entries</h4>
+                <p>45</p>
+            </div>
+
+            <div class="summary-box">
+                <h4>Total Exits</h4>
+                <p>40</p>
+            </div>
+
+            <div class="summary-box">
+                <h4>Currently Parked</h4>
+                <p>35</p>
+            </div>
+
+            <div class="summary-box">
+                <h4>Total Revenue</h4>
+                <p>₹1200</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        © 2026 Parking Lot Management System
+
+    </footer>
+
+</body>
+</html>

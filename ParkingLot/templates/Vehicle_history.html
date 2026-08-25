@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle History</title>
+
+    <link rel="stylesheet" href="../static/Vehicle_history.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <div class="icon">📋</div>
+
+        <h1>Vehicle History</h1>
+
+        <p>View and manage all vehicle parking records</p>
+
+    </div>
+
+    <!-- Summary Cards -->
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Total Records</h3>
+            <h2>150</h2>
+        </div>
+
+        <div class="card">
+            <h3>Today's Exit</h3>
+            <h2>25</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Revenue</h3>
+            <h2>₹4500</h2>
+        </div>
+
+    </div>
+
+    <!-- Date Filter -->
+
+    <div class="filter-section">
+
+        <div class="input-group">
+            <label>From Date</label>
+            <input type="date">
+        </div>
+
+        <div class="input-group">
+            <label>To Date</label>
+            <input type="date">
+        </div>
+
+        <button class="filter-btn">
+            Filter
+        </button>
+
+    </div>
+
+    <!-- Search Vehicle -->
+
+    <div class="search-section">
+
+        <input type="text"
+               placeholder="Search Vehicle Number">
+
+        <button class="search-btn">
+            Search
+        </button>
+
+    </div>
+
+    <!-- History Table -->
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Sr No</th>
+                    <th>Vehicle No</th>
+                    <th>Owner</th>
+                    <th>Slot</th>
+                    <th>Entry Time</th>
+                    <th>Exit Time</th>
+                    <th>Duration</th>
+                    <th>Charge</th>
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>1</td>
+                    <td>MH01AB1234</td>
+                    <td>Manish</td>
+                    <td>A3</td>
+                    <td>10:00 AM</td>
+                    <td>12:00 PM</td>
+                    <td>2 Hours</td>
+                    <td>₹40</td>
+                    <td>
+                        <span class="completed">
+                            Completed
+                        </span>
+                    </td>
+                </tr>
+
+                <tr class="highlight">
+                    <td>2</td>
+                    <td>MH02CD5678</td>
+                    <td>Rahul</td>
+                    <td>B1</td>
+                    <td>09:00 AM</td>
+                    <td>11:30 AM</td>
+                    <td>2.5 Hours</td>
+                    <td>₹50</td>
+                    <td>
+                        <span class="completed">
+                            Completed
+                        </span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>MH03XY9999</td>
+                    <td>Amit</td>
+                    <td>C2</td>
+                    <td>08:00 AM</td>
+                    <td>10:00 AM</td>
+                    <td>2 Hours</td>
+                    <td>₹40</td>
+                    <td>
+                        <span class="completed">
+                            Completed
+                        </span>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Button -->
+
+    <div class="button-group">
+
+        <button class="dashboard-btn"
+                onclick="window.location.href='/Dashboard'">
+
+            Back To Dashboard
+
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
