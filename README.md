@@ -1,6 +1,3 @@
-# parking-lot-management-system
-A web-based Parking Lot Management System to manage vehicle entries, exits, parking slots &amp; records — built with HTML, CSS, Flask &amp; MySQL.
-
 # 🚗 Parking Lot Management System
 
 A web-based system to manage vehicle entries, exits, parking slots, and parking records in an organized and efficient way — built as a hands-on learning project to strengthen full-stack development skills.
